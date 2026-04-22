@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Confirmation</title>
+    <style>
+        .code-container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 10px;
+        }
+        .code-box {
+            width: 55px;
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            margin-left: 10px;
+            padding: 5px;
+            font-size: 24px;
+            font-weight: bold;
+            color: #1f2937;
+            background-color: #e5e7eb;
+            border-bottom: 3px solid #3b82f6;
+            line-height: 1; /* إضافة هذه الخاصية */
+        }
+        .space-code{
+            margin-top: 20px;
+            margin-left: 20px;
+            color: rgb(46, 44, 44);
+        }
+    </style>
+</head>
+<body>
+
+    <div style="background-color: #ffffff; font-family: Arial, sans-serif; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); max-width: 400px; margin: 20px auto;">
+        <h2 style="color: #374151; font-size: 24px; font-weight: bold;">QSM Account Verification</h2>
+        <p style="color: #6b7280; margin-top: 10px;">Thank you for joining us, <strong>{{Name}}</strong>!</p>
+        <p style="color: #6b7280; margin-top: 10px;">Please submit the verification code <strong>that expire after 15 minute</strong> below to complete your account registration process:</p>
+
+        <div class="code-container">
+            <div class="code-box">
+                <span class="space-code">{{CI1}}</span>
+            </div>
+            <div class="code-box">
+                <span class="space-code">{{CI2}}</span>
+            </div>
+            <div class="code-box">
+                <span class="space-code">{{CI3}}</span>
+            </div>
+            <div class="code-box">
+                <span class="space-code">{{CI4}}</span>
+            </div>
+        </div>
+
+        <p style="color: #9ca3af; margin-top: 20px; font-size: 12px;">Copyright © 2025 QSM. All rights reserved.</p>
+    </div>
+
+</body>
+</html>

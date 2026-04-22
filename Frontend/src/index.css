@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import '@fontsource/roboto';
+
+@font-face {
+    font-family: 'AraHamah1964';
+    src: url('Fonts/Ara Hamah 1964 R.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+// old color #dfdff4
+::selection {
+  background-color: #afdff4;
+}
+
+h1 {
+  font-family: 'AraHamah1964', sans-serif;
+}
